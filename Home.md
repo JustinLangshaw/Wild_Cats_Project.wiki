@@ -1,5 +1,3 @@
-Welcome to the Wild_Cats_Project wiki!
-
 
 team member instructions:
 
