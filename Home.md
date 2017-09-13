@@ -11,7 +11,10 @@ go online, and fork "Wild_Cats_Project" from my profile "github.com/JustinLangsh
 
 click the clone button and open in gui. place it in the folder where you will edit files.
 
-click fetch origin
+
+=========== every time you edit something ============
+
+click fetch origin / sync
 
 edit the file on your computer
 
