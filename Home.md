@@ -18,7 +18,7 @@ click fetch origin / sync
 
 edit the file on your computer
 
-go back into the gui, give summary and click commit to master
+go back into the gui, give summary AND description and click commit to master
 
 click push changes/sync
 
