@@ -22,7 +22,11 @@ go back into the gui, give summary AND description and click commit to master
 
 click push changes/sync
 
-on the site click submit pull request. 
+click open on the github.com, and you should be in your branch on the website. 
+
+click new pull request. Make sure the base fork says JustinLangshaw/Wild_Cats_Project and the head fork is your branch. 
+
+If everything was done right, it should say "Able to merge". Click Create pull request. 
 
 click JustinLangshaw as reviewer
 
